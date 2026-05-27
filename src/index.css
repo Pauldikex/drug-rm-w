@@ -131,3 +131,13 @@
     @apply font-sans;
     }
 }
+
+/* Hide non-printable elements when printing */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+  }
+}
